@@ -89,78 +89,78 @@
         <div class="newsletter-container">
             <div class="newsletter-header">
                 <h1>Resumen Semanal de Ciberseguridad</h1>
-                <div class="date">Semana del 11 de septiembre, 2026</div>
+                <div class="date">Semana del 14 de septiembre, 2026</div>
             </div>
             <div class="newsletter-intro">
                 <p>Mantente al día con las últimas amenazas, vulnerabilidades y desarrollos en ciberseguridad. Nuestro resumen semanal te brinda información clave de fuentes confiables para proteger tu organización.</p>
             </div>
             <section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/09/adobe-patches-magento-zero-day.html">Adobe Patches Magento Zero-Day Exploited to Deploy Rust Backdoor and PHP Web Shell</a></h2>
+    <span class="threat-level low">AMENAZA BAJA</span>
+    <h2><a href="https://isc.sans.edu/diary/rss/33330">ISC Stormcast For Friday, September 11th, 2026 https://isc.sans.edu/podcastdetail/10090, (Fri, Sep 11th)</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Adobe publicó parches de seguridad para una vulnerabilidad crítica (CVE-2026-75650, con puntaje CVSS de 10.0) que afecta a Adobe Commerce y Magento Open Source. La falla, identificada con el nombre clave StyleSmuggler, ha sido explotada activamente como un ataque de día cero desde el 4 de septiembre de 2026 para infiltrar puertas traseras desarrolladas en Rust y shells web en PHP.</p>
+    <p>El podcast diario del SANS Internet Storm Center ofrece una actualización concisa sobre las principales amenazas y novedades en el panorama de la ciberseguridad. En esta entrega se revisan las alertas más recientes, parches publicados y anomalías observadas en el tráfico de red para mantener protegidos los entornos corporativos.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Calificada con la máxima severidad (CVSS 10.0) debido a la posibilidad de ejecución remota de código sin autenticación.</li>
-            <li>Los atacantes aprovechan la brecha para instalar backdoors en Rust y herramientas de persistencia en servidores comprometidos.</li>
-            <li>Se recomienda a los administradores actualizar de inmediato a las versiones parchadas de Magento y Adobe Commerce.</li>
+            <li>Resumen de los vectores de ataque emergentes detectados en las últimas horas.</li>
+            <li>Recomendaciones operativas para administradores de sistemas y analistas de seguridad.</li>
+            <li>Monitoreo de actividad maliciosa recurrente y vulnerabilidades en discusión técnica.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://blog.talosintelligence.com/clearfake-webdav-infection-chain/">ClearFake WebDAV infection chain delivers Amatera stealer, ZigCryptoStealer, and NetSupport Manager</a></h2>
+    <h2><a href="https://www.cisa.gov/news-events/alerts/2026/09/11/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA Adds Three Known Exploited Vulnerabilities to Catalog   </a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Cisco Talos identificó una campaña de distribución del malware Amatera que recurre a recursos WebDAV, Cloudflare Workers, BNB Smart Chain e ingeniería social tipo ClickFix para comprometer entidades del gobierno de Ucrania. El ataque busca robar credenciales y criptomonedas mediante Amatera y ZigCryptoStealer, además de desplegar el software NetSupport Manager sin autorización para tareas de espionaje atribuidas a un grupo ruso.</p>
+    <p>La agencia CISA incorporó tres vulnerabilidades aprovechadas de forma activa en ataques reales (CVE-2026-42016, CVE-2026-42018 y CVE-2026-84869) a su catálogo de vulnerabilidades explotadas conocidas (KEV). Las entidades del gobierno federal tienen la obligación de remediarlas con urgencia conforme a la directiva BOD 26-04, e instan a todas las organizaciones a parchar estos fallos críticos a la brevedad.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Utiliza técnicas avanzadas de evasión combinando señuelos ClickFix con WebDAV y la red BNB Smart Chain.</li>
-            <li>El objetivo principal es la sustracción de billeteras de criptoactivos e información confidencial de acceso.</li>
-            <li>Instala NetSupport Manager de forma encubierta para otorgar a los atacantes control remoto continuo sobre los equipos.</li>
+            <li>Se confirmó la explotación activa de las tres fallas por parte de actores de amenazas.</li>
+            <li>Las vulnerabilidades identificadas representan vectores de acceso inicial y compromiso severo.</li>
+            <li>CISA exhorta a empresas privadas y públicas a aplicar los parches correspondientes de inmediato.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://thehackernews.com/2026/09/sap-patches-cvss-100-kernel-flaw.html">SAP Patches CVSS 10.0 Kernel Flaw Enabling Unauthenticated Remote Code Execution</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>SAP liberó actualizaciones de emergencia para resolver una vulnerabilidad crítica de corrupción de memoria con puntaje máximo de CVSS 10.0 (CVE-2026-44756) en el procesamiento de SAP Extended Passport (EPP). El fallo permite la ejecución remota de código sin necesidad de autenticarse, lo que pone en jaque total la confidencialidad, integridad y disponibilidad de las plataformas afectadas.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>Alcanza la máxima severidad (CVSS 10.0) por permitir toma de control completa del sistema sin credenciales previas.</li>
+            <li>La falla reside en la gestión de memoria del kernel dentro del módulo SAP Extended Passport.</li>
+            <li>Es prioritario desplegar los parches oficiales de inmediato en todos los despliegues empresariales de SAP.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level medium">AMENAZA MEDIA</span>
+    <h2><a href="https://thehackernews.com/2026/09/bengalseo-poisons-bing-search-results.html">BengalSEO Poisons Bing Search Results to Deliver MayaBot and Tech Support Scams</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>Investigadores detectaron una extensa campaña de envenenamiento de motores de búsqueda denominada BengalSEO, la cual adultera los resultados de Bing para infectar a las víctimas con el malware MayaBot y dirigirlas a fraudes de soporte técnico falso. La operación, rastreada por The DFIR Report, opera desde 2015 desde Rajastán, India, respaldada por dos supuestas empresas de servicios de TI bajo el nombre WeConnect.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>Manipulan el posicionamiento web en Bing para colocar portales maliciosos en los primeros resultados.</li>
+            <li>Propagan el malware MayaBot y orquestan estafas de soporte técnico para engañar y cobrarle a los usuarios.</li>
+            <li>La infraestructura fraudulenta ha operado de forma continuada durante casi una década bajo fachadas comerciales.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level low">AMENAZA BAJA</span>
-    <h2><a href="https://thehackernews.com/2026/09/what-it-took-to-reach-1-billion-build.html">What It Took to Reach 1 Billion Build Manifests</a></h2>
+    <h2><a href="https://fidelissecurity.com/threatgeek/threat-detection-response/ddos-incident-response/">How to Test a DDoS Incident Response Playbook with Tabletop Exercises</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Un recuento técnico sobre el proceso y los desafíos de ingeniería necesarios para rastrear y procesar mil millones de manifiestos de compilación en el ecosistema de desarrollo de software. El reporte destaca la creciente necesidad de asegurar la procedencia del código y reforzar las medidas de seguridad dentro de las cadenas de suministro de software modernas mediante listas de materiales (SBOM).</p>
+    <p>Este recurso expone las mejores prácticas para poner a prueba y perfeccionar los planes de respuesta a incidentes de denegación de servicio distribuido (DDoS) mediante simulacros de escritorio (tabletop exercises). La guía ayuda a los equipos de seguridad a evaluar sus canales de comunicación, toma de decisiones y capacidades técnicas ante un ataque masivo sin comprometer la operación real.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Aborda la importancia crítica de verificar la procedencia del software para prevenir ataques a la cadena de suministro.</li>
-            <li>Examina los retos técnicos de infraestructura y almacenamiento masivo que representa auditar dependencias a gran escala.</li>
-            <li>Resalta el papel fundamental de los manifiestos y estándares SBOM para robustecer la postura defensiva en entornos DevOps.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/09/freeipa-flaw-chain-lets-anonymous.html">FreeIPA Flaw Chain Lets Anonymous Clients Create Reusable Administrator Credentials</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>Se descubrió una vulnerabilidad crítica en la plataforma de gestión de identidades FreeIPA que, al combinarse con otro fallo en el servidor de directorios 389 Directory Server, permite a clientes no autenticados generar credenciales de administrador permanentes. Con esto, atacantes remotos pueden tomar control absoluto sobre cualquier dominio Linux gestionado por la solución.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>No se requiere ningún tipo de credencial o autenticación previa para ejecutar el encadenamiento de exploits.</li>
-            <li>Permite crear identidades administrativas reutilizables que pasan desapercibidas ante auditorías básicas.</li>
-            <li>Otorga privilegios totales sobre la infraestructura y los accesos federados de la organización afectada.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/09/autonomous-ai-agents-compromise.html">Autonomous AI Agents Compromise Thousands of Credentials in Under Six Hours</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>Grupos cibercriminales han comenzado a utilizar plataformas de ataque multiagente totalmente automatizadas y potenciadas por inteligencia artificial, logrando vulnerar miles de credenciales corporativas en menos de seis horas. El Grupo de Inteligencia contra Amenazas de Google (GTIG) advirtió que estos actores están perfeccionando sus modelos para atacar directamente infraestructuras y sistemas propietarios de IA.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>La coordinación autónoma entre agentes de IA acelera exponencialmente las fases de reconocimiento, explotación y exfiltración.</li>
-            <li>Se lograron recolectar y comprometer volúmenes masivos de credenciales en plazos inferiores a seis horas.</li>
-            <li>Existe un creciente interés por parte de los ciberdelincuentes en vulnerar y explotar sistemas de IA propietarios en las empresas.</li>
+            <li>Diseño de simulaciones realistas de ataques DDoS adaptadas a la infraestructura de la organización.</li>
+            <li>Identificación de cuellos de botella en la comunicación entre áreas técnicas, ejecutivas y proveedores externos.</li>
+            <li>Actualización continua de los playbooks con base en los errores y áreas de mejora descubiertas en los ejercicios.</li>
         </ul>
     </div>
 </section>
