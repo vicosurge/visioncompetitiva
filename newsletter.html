@@ -89,78 +89,78 @@
         <div class="newsletter-container">
             <div class="newsletter-header">
                 <h1>Resumen Semanal de Ciberseguridad</h1>
-                <div class="date">Semana del 7 de diciembre, 2026</div>
+                <div class="date">Semana del 11 de diciembre, 2026</div>
             </div>
             <div class="newsletter-intro">
                 <p>Mantente al día con las últimas amenazas, vulnerabilidades y desarrollos en ciberseguridad. Nuestro resumen semanal te brinda información clave de fuentes confiables para proteger tu organización.</p>
             </div>
             <section class="article-section">
-    <span class="threat-level medium">AMENAZA MEDIA</span>
-    <h2><a href="https://thehackernews.com/2026/12/lunex-stealer-targets-european.html">Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</a></h2>
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways">What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Investigadores de ciberseguridad revelaron una campaña activa de Lunex Stealer, una plataforma de malware como servicio (MaaS) enfocada en atacar empresas del sector hotelero en Europa. Los atacantes emplean archivos JScript ofuscados, extensiones falsas que se hacen pasar por Google Translate y una infraestructura de comando y control montada sobre tecnología blockchain para pasar desapercibidos.</p>
+    <p>Wiz Research analizó la telemetría generada por pruebas ofensivas autónomas en entornos empresariales en la nube, revelando que el 36% de las organizaciones descubren vulnerabilidades críticas comprobadas en menos de una hora. Los resultados demuestran que el riesgo actual está dominado por fallas de lógica y rupturas en los límites de confianza—como problemas en el control de acceso y evasiones de autenticación—en lugar de vulnerabilidades conocidas tradicionales (CVE).</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>El malware se distribuye a través de complementos maliciosos disfrazados de la extensión oficial de Google Translate.</li>
-            <li>Aprovecha registros y contratos en blockchain para dificultar el rastreo y desmantelamiento de sus servidores de comando y control.</li>
-            <li>Su objetivo principal es la extracción de credenciales, datos de pago e información operativa confidencial de hoteles y agencias turísticas.</li>
+            <li>El 36% de los entornos corporativos evaluados presentó fallas críticas explotables durante la primera hora de escaneo ofensivo autónomo.</li>
+            <li>Las fallas de lógica y la mala configuración de permisos representan el peligro más grave en la nube por encima de los CVE clásicos.</li>
+            <li>Se resalta la urgencia de fortalecer los controles de identidad y los perímetros de confianza para evitar accesos no autorizados.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04">Schneider Electric Oracle Java SE and OpenJDK</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>Schneider Electric publicó un aviso de seguridad ante la vulnerabilidad conocida como Java4Shell (CVE-2026-114938), un desbordamiento de búfer en la memoria heap que compromete tanto a Oracle Java SE como a OpenJDK. Esta falla impacta directamente a varias de sus soluciones de gestión y energía, incluyendo plataformas clave como EcoStruxure y PowerChute.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>La vulnerabilidad Java4Shell (CVE-2026-114938) genera un desbordamiento de búfer en el heap dentro de entornos Java críticos.</li>
+            <li>Sistemas industriales y de monitoreo de energía como EcoStruxure y PowerChute quedaron expuestos al problema.</li>
+            <li>La CISA recomienda aplicar de inmediato las actualizaciones y parches proporcionados para proteger los sistemas de control industrial.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level medium">AMENAZA MEDIA</span>
+    <h2><a href="https://isc.sans.edu/diary/rss/33576">Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>Un investigador expuso a internet un servidor vulnerable de Keycloak a manera de trampa (honeypot) para monitorear ataques dirigidos a la vulnerabilidad Java4Shell (CVE-2026-114938). Tras revisar alrededor de 30,000 peticiones maliciosas, no se detectó ningún exploit activo para Java4Shell, aunque sí se observó un intenso escaneo enfocado en routers ASUS, sondeos de reconocimiento y búsqueda de fallas comunes.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>No se registraron intentos directos de explotación contra Java4Shell en la muestra de 30,000 peticiones analizadas.</li>
+            <li>El grueso del tráfico malicioso consistió en rastreos automatizados dirigidos a vulnerabilidades en routers residenciales de ASUS.</li>
+            <li>El ejercicio confirmó que la mayor parte del tráfico hostil en internet sigue estando compuesto por escaneos oportunistas e indiscriminados.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level low">AMENAZA BAJA</span>
-    <h2><a href="https://www.malwarebytes.com/blog/ai/2026/12/can-ai-break-post-quantum-encryption-heres-what-anthropic-found">Can AI break post-quantum encryption? Here’s what Anthropic found</a></h2>
+    <h2><a href="https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer">UK’s under-16 social media ban: Which sites will it cover and will kids be safer?</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Una versión experimental y no pública del modelo Claude de Anthropic identificó un vector de ataque teórico contra las operaciones matemáticas que sustentan los estándares de cifrado poscuántico ML-KEM y ML-DSA. No obstante, los especialistas enfatizan que se trata de un escenario meramente teórico que resulta impráctico de explotar en el mundo real, por lo que instan a las organizaciones a continuar sin freno su migración criptográfica.</p>
+    <p>El gobierno británico presentó una propuesta para prohibir que menores de 16 años abran cuentas en redes sociales a partir de mayo de 2027. Aunque la medida busca proteger a los jóvenes de posibles riesgos en línea, especialistas en ciberseguridad y privacidad advierten sobre los peligros de recopilar datos sensibles para verificar la edad y sugieren regular el diseño de las plataformas para todos los usuarios en lugar de recurrir al veto.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>La IA descubrió debilidades analíticas que no son viables de ejecutar contra implementaciones activas de cifrado en entornos reales.</li>
-            <li>Los algoritmos ML-KEM y ML-DSA continúan considerándose seguros y confiables para proteger datos a largo plazo frente a futuras computadoras cuánticas.</li>
-            <li>Los expertos recomiendan a los equipos de seguridad corporativa no pausar sus planes de transición a la criptografía poscuántica.</li>
+            <li>La iniciativa británica pretende vetar el acceso a plataformas sociales a personas menores de 16 años para mayo de 2027.</li>
+            <li>Existen serias dudas sobre cómo se verificará la edad sin vulnerar la privacidad mediante la entrega de identificaciones oficiales o datos biométricos.</li>
+            <li>Especialistas consideran más efectivo modificar los algoritmos adictivos y mecanismos de diseño de las plataformas que imponer bloqueos de edad.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html">WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html">GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Aplicaciones como WhatsApp, Telegram y Trust Wallet están exigiendo a los usuarios de iPhone actualizar de inmediato su sistema operativo iOS tras detectarse una serie de ataques web a gran escala. Estas agresiones emplean kits de exploits avanzados como Coruna y DarkSword, capaces de vulnerar dispositivos mediante ataques zero-click o half-click con el simple hecho de ingresar a páginas infectadas o visualizar anuncios manipulados.</p>
+    <p>Una revisión exhaustiva del historial de commits en GitHub reveló la existencia de la Operación ShadowCloud, una campaña de ciberespionaje atribuida a atacantes de habla china con más de dos años de actividad. El grupo abusó de repositorios públicos de GitHub para estructurar canales de comando y control (C2) usando puertas traseras como GitDoor y GraphDoor, con el fin de espiar a dependencias gubernamentales, fuerzas armadas y cuerpos diplomáticos en todo el mundo.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Los kits de exploits Coruna y DarkSword comprometen dispositivos iOS sin requerir descargas manuales por parte de la víctima.</li>
-            <li>Las infecciones se propagan mediante redes de publicidad digital comprometida (malvertising) y sitios web de alto tráfico infectados.</li>
-            <li>Las plataformas de mensajería y carteras de criptomonedas buscan forzar las actualizaciones para blindar tokens de sesión y billeteras digitales.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>El repositorio oficial RubyGems.org parchó de emergencia una vulnerabilidad crítica de validación de metadatos (rastreada como GHSA-7h7w-m82c-x2xg con CVSS 9.0). El fallo permitía a cualquier desarrollador con permisos para subir paquetes inyectar expresiones regulares maliciosas, lo que provocaba la ejecución remota de código arbitrario en las etapas de prueba local. Aunque la plataforma central ya fue protegida, el fallo representaba un riesgo severo para la cadena de suministro de software.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>La falla calificada con CVSS 9.0 radicaba en un procesamiento defectuoso de expresiones regulares dentro de los metadatos de las gemas.</li>
-            <li>Cualquier actor malicioso con una llave de API válida para publicar paquetes podía detonar la ejecución remota de código no autorizado.</li>
-            <li>La telemetría del registro oficial confirmó que no existieron intentos exitosos de explotación antes de que se aplicara el parche.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level medium">AMENAZA MEDIA</span>
-    <h2><a href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html">ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>Investigadores de seguridad descubrieron que ARTEX, una herramienta autónoma de pruebas de penetración basada en inteligencia artificial y utilizada por ciberdelincuentes, contiene fallas que permiten a sus propios objetivos contraatacarla. Pruebas controladas demostraron que la configuración de señuelos en los servidores atacados puede engañar al agente inteligente para que ejecute código adverso, abriendo una terminal remota (reverse shell) en el contenedor del atacante.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>ARTEX opera de forma autónoma analizando vulnerabilidades y lanzando ataques sin intervención humana directa.</li>
-            <li>Los entornos defensivos pueden manipular las respuestas del sistema para provocar que la IA del atacante ejecute instrucciones arbitrarias.</li>
-            <li>El fallo permite a los analistas defensivos infiltrar los contenedores de los ciberdelincuentes y recolectar inteligencia valiosa sobre sus operaciones.</li>
+            <li>Se recuperaron más de 80,409 comandos de espionaje ocultos a plena vista en el historial de versiones de GitHub.</li>
+            <li>La campaña empleó herramientas personalizadas como GitDoor y GraphDoor para comunicarse con su infraestructura C2 mediante servicios legítimos.</li>
+            <li>Los principales objetivos del ataque fueron instituciones gubernamentales, cuerpos diplomáticos y entidades militares a nivel global.</li>
         </ul>
     </div>
 </section>
