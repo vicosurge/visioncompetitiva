@@ -89,78 +89,78 @@
         <div class="newsletter-container">
             <div class="newsletter-header">
                 <h1>Resumen Semanal de Ciberseguridad</h1>
-                <div class="date">Semana del 11 de diciembre, 2026</div>
+                <div class="date">Semana del 14 de diciembre, 2026</div>
             </div>
             <div class="newsletter-intro">
                 <p>Mantente al día con las últimas amenazas, vulnerabilidades y desarrollos en ciberseguridad. Nuestro resumen semanal te brinda información clave de fuentes confiables para proteger tu organización.</p>
             </div>
             <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways">What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html">Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Wiz Research analizó la telemetría generada por pruebas ofensivas autónomas en entornos empresariales en la nube, revelando que el 36% de las organizaciones descubren vulnerabilidades críticas comprobadas en menos de una hora. Los resultados demuestran que el riesgo actual está dominado por fallas de lógica y rupturas en los límites de confianza—como problemas en el control de acceso y evasiones de autenticación—en lugar de vulnerabilidades conocidas tradicionales (CVE).</p>
+    <p>Palo Alto Networks dio a conocer una vulnerabilidad crítica de validación indebida de firmas (CVE-2026-0342) en la función de autenticación SAML de su software PAN-OS. Este fallo permite a atacantes no autenticados provocar una denegación de servicio o enviar solicitudes no autorizadas, y ya se reporta que está siendo aprovechada activamente en ataques reales.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>El 36% de los entornos corporativos evaluados presentó fallas críticas explotables durante la primera hora de escaneo ofensivo autónomo.</li>
-            <li>Las fallas de lógica y la mala configuración de permisos representan el peligro más grave en la nube por encima de los CVE clásicos.</li>
-            <li>Se resalta la urgencia de fortalecer los controles de identidad y los perímetros de confianza para evitar accesos no autorizados.</li>
+            <li>La falla crítica CVE-2026-0342 afecta la autenticación basada en SAML en firewalls PAN-OS.</li>
+            <li>Permite a atacantes remotos sin credenciales interrumpir el servicio o realizar peticiones no autorizadas.</li>
+            <li>Se detectaron ataques activos en entornos reales, por lo que se recomienda aplicar los parches con urgencia.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04">Schneider Electric Oracle Java SE and OpenJDK</a></h2>
+    <h2><a href="https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched">CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Schneider Electric publicó un aviso de seguridad ante la vulnerabilidad conocida como Java4Shell (CVE-2026-114938), un desbordamiento de búfer en la memoria heap que compromete tanto a Oracle Java SE como a OpenJDK. Esta falla impacta directamente a varias de sus soluciones de gestión y energía, incluyendo plataformas clave como EcoStruxure y PowerChute.</p>
+    <p>Microsoft liberó un parche de emergencia fuera de ciclo para atender la vulnerabilidad CVE-2026-105519, un fallo crítico de ejecución remota de código en Internet Information Services (IIS). Dicha vulnerabilidad zero-day está siendo explotada de forma activa y ya fue incorporada al catálogo de vulnerabilidades explotadas conocidas (KEV) de CISA.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>La vulnerabilidad Java4Shell (CVE-2026-114938) genera un desbordamiento de búfer en el heap dentro de entornos Java críticos.</li>
-            <li>Sistemas industriales y de monitoreo de energía como EcoStruxure y PowerChute quedaron expuestos al problema.</li>
-            <li>La CISA recomienda aplicar de inmediato las actualizaciones y parches proporcionados para proteger los sistemas de control industrial.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level medium">AMENAZA MEDIA</span>
-    <h2><a href="https://isc.sans.edu/diary/rss/33576">Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>Un investigador expuso a internet un servidor vulnerable de Keycloak a manera de trampa (honeypot) para monitorear ataques dirigidos a la vulnerabilidad Java4Shell (CVE-2026-114938). Tras revisar alrededor de 30,000 peticiones maliciosas, no se detectó ningún exploit activo para Java4Shell, aunque sí se observó un intenso escaneo enfocado en routers ASUS, sondeos de reconocimiento y búsqueda de fallas comunes.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>No se registraron intentos directos de explotación contra Java4Shell en la muestra de 30,000 peticiones analizadas.</li>
-            <li>El grueso del tráfico malicioso consistió en rastreos automatizados dirigidos a vulnerabilidades en routers residenciales de ASUS.</li>
-            <li>El ejercicio confirmó que la mayor parte del tráfico hostil en internet sigue estando compuesto por escaneos oportunistas e indiscriminados.</li>
+            <li>Vulnerabilidad zero-day crítica que permite la ejecución remota de código (RCE) en Microsoft IIS.</li>
+            <li>Microsoft tuvo que lanzar una actualización fuera de banda para mitigar el ataque de forma inmediata.</li>
+            <li>La vulnerabilidad ya fue catalogada por CISA en su lista KEV debido a su explotación activa en la red.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level low">AMENAZA BAJA</span>
-    <h2><a href="https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer">UK’s under-16 social media ban: Which sites will it cover and will kids be safer?</a></h2>
+    <h2><a href="https://isc.sans.edu/diary/rss/33608">A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>El gobierno británico presentó una propuesta para prohibir que menores de 16 años abran cuentas en redes sociales a partir de mayo de 2027. Aunque la medida busca proteger a los jóvenes de posibles riesgos en línea, especialistas en ciberseguridad y privacidad advierten sobre los peligros de recopilar datos sensibles para verificar la edad y sugieren regular el diseño de las plataformas para todos los usuarios en lugar de recurrir al veto.</p>
+    <p>Esta publicación del SANS Internet Storm Center conmemora el retiro del Dr. Johannes Ullrich de su cargo como Director, reconociendo su trayectoria, su constante labor de mentoría y sus aportaciones fundamentales a la comunidad de seguridad de la información a nivel global.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>La iniciativa británica pretende vetar el acceso a plataformas sociales a personas menores de 16 años para mayo de 2027.</li>
-            <li>Existen serias dudas sobre cómo se verificará la edad sin vulnerar la privacidad mediante la entrega de identificaciones oficiales o datos biométricos.</li>
-            <li>Especialistas consideran más efectivo modificar los algoritmos adictivos y mecanismos de diseño de las plataformas que imponer bloqueos de edad.</li>
+            <li>Se anuncia el retiro del Dr. Johannes Ullrich como Director del SANS Internet Storm Center.</li>
+            <li>Se le rinde homenaje por décadas de liderazgo y análisis de amenazas para la comunidad infosec.</li>
+            <li>Es una nota de reconocimiento y no representa un vector de riesgo ni vulnerabilidad para las organizaciones.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html">GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</a></h2>
+    <h2><a href="https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data">Nestlé confirms hackers accessed employee, consumer, and partner data</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Una revisión exhaustiva del historial de commits en GitHub reveló la existencia de la Operación ShadowCloud, una campaña de ciberespionaje atribuida a atacantes de habla china con más de dos años de actividad. El grupo abusó de repositorios públicos de GitHub para estructurar canales de comando y control (C2) usando puertas traseras como GitDoor y GraphDoor, con el fin de espiar a dependencias gubernamentales, fuerzas armadas y cuerpos diplomáticos en todo el mundo.</p>
+    <p>Nestlé confirmó que ciberdelincuentes obtuvieron acceso indebido a información corporativa que incluye datos de empleados, consumidores y socios comerciales. Dos organizaciones criminales dedicadas a la extorsión, Emperador y The Cabal, se adjudicaron la responsabilidad del ataque, llegando una de ellas a exigir un rescate de 80 millones de dólares.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Se recuperaron más de 80,409 comandos de espionaje ocultos a plena vista en el historial de versiones de GitHub.</li>
-            <li>La campaña empleó herramientas personalizadas como GitDoor y GraphDoor para comunicarse con su infraestructura C2 mediante servicios legítimos.</li>
-            <li>Los principales objetivos del ataque fueron instituciones gubernamentales, cuerpos diplomáticos y entidades militares a nivel global.</li>
+            <li>Compromiso masivo de datos confidenciales pertenecientes a empleados, clientes y socios de Nestlé.</li>
+            <li>Los grupos cibercriminales Emperador y The Cabal se atribuyeron el ciberataque.</li>
+            <li>Uno de los grupos de extorsión exige el pago de 80 millones de dólares para no divulgar la información.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level medium">AMENAZA MEDIA</span>
+    <h2><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04">Sungrow Logger1000A</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>CISA emitió un aviso de seguridad industrial sobre fallos de seguridad en el registrador de datos Sungrow Logger1000A. Entre las deficiencias reportadas destacan la verificación incorrecta de firmas criptográficas y el empleo de llaves criptográficas fijas (hard-coded), lo que podría permitir a un atacante obtener accesos no autorizados al equipo.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>Afecta a dispositivos industriales Sungrow Logger1000A utilizados en la gestión de infraestructura energética.</li>
+            <li>Identifican uso de claves criptográficas integradas en el código y fallas de validación de firmas.</li>
+            <li>Podría permitir que actores no autorizados intervengan en la operación de dispositivos ICS/SCADA.</li>
         </ul>
     </div>
 </section>
