@@ -89,78 +89,78 @@
         <div class="newsletter-container">
             <div class="newsletter-header">
                 <h1>Resumen Semanal de Ciberseguridad</h1>
-                <div class="date">Semana del 18 de diciembre, 2026</div>
+                <div class="date">Semana del 21 de diciembre, 2026</div>
             </div>
             <div class="newsletter-intro">
                 <p>Mantente al día con las últimas amenazas, vulnerabilidades y desarrollos en ciberseguridad. Nuestro resumen semanal te brinda información clave de fuentes confiables para proteger tu organización.</p>
             </div>
             <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html">New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>El grupo de ciberamenazas alineado con Irán conocido como Rusty Boots atacó a una empresa vinculada al sector de defensa en Israel utilizando un wiper UEFI programado en Rust llamado RandReaper, diseñado para destruir datos en disco y dejar los sistemas completamente inoperables.</p>
+    <p>Etherscan dio a conocer que un grupo de atacantes aprovechó las vulnerabilidades recién corregidas conocidas como NemesIIS (CVE-2026-142748) e IIS2Bleed (CVE-2026-145705) en Microsoft ASP.NET e IIS para comprometer algunos de sus servidores. Estos fallos críticos están siendo blanco de explotación activa y masiva a nivel global.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>El malware RandReaper ataca a bajo nivel mediante UEFI para borrar permanentemente los datos del almacenamiento.</li>
-            <li>La operación fue atribuida al grupo cibernético Rusty Boots, con historial de ciberataques contra objetivos israelíes.</li>
-            <li>El ataque buscaba provocar una disrupción operativa total al impedir el arranque de los equipos afectados.</li>
+            <li>Atacantes lograron vulnerar servidores de Etherscan explotando fallas críticas en ASP.NET e IIS.</li>
+            <li>Las vulnerabilidades NemesIIS e IIS2Bleed presentan explotación activa generalizada en todo el mundo.</li>
+            <li>Se recomienda a los administradores de sistemas aplicar con urgencia los parches emitidos por Microsoft.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
-    <span class="threat-level low">AMENAZA BAJA</span>
-    <h2><a href="https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/">SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses</a></h2>
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html">Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>SentinelOne anunció una alianza estratégica y su papel como patrocinador fundador de la Iniciativa de Autonomía Cibernética del CyLab de la Universidad Carnegie Mellon, con el fin de investigar y desarrollar sistemas avanzados de defensa cibernética basados en inteligencia artificial.</p>
+    <p>Cibercriminales están explotando activamente dos vulnerabilidades de escalamiento de privilegios de alta severidad (CVE-2026-152070 y CVE-2026-152079) en el plugin de Acronis Backup para cPanel y WHM. Acronis lanzó la versión 1.9.3.1039 para mitigar estos fallos de seguridad.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>SentinelOne y CyLab de Carnegie Mellon colaborarán en el desarrollo de defensas automatizadas con IA.</li>
-            <li>El proyecto busca reducir los tiempos de respuesta ante incidentes complejos sin depender exclusivamente del factor humano.</li>
-            <li>La iniciativa impulsa la investigación académica aplicada a la mitigación proactiva de amenazas modernas.</li>
+            <li>Las fallas permiten a usuarios con pocos privilegios obtener acceso administrativo total en cPanel y WHM.</li>
+            <li>Se ha confirmado actividad maliciosa en entornos de producción que explota ambos vectores de ataque.</li>
+            <li>Es indispensable actualizar de inmediato el plugin de Acronis a la compilación 1.9.3.1039.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://unit42.paloaltonetworks.com/booba-project-extortion/">Booba Project: A New Extortion Group Targeting Healthcare</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>El equipo de Unit 42 se encuentra monitoreando al grupo CL-CRI-1316, una nueva banda de ransomware de doble extorsión llamada Booba Project. Este grupo ha atacado a cerca de 100 organizaciones desde mediados de 2026, enfocando sus operaciones principalmente en el sector salud y en infraestructuras críticas.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>Booba Project emplea técnicas de doble extorsión, amenazando con filtrar expedientes y datos confidenciales.</li>
+            <li>Cerca de 100 entidades han sido atacadas, con un impacto desproporcionado en hospitales y clínicas.</li>
+            <li>La amenaza pone en grave riesgo la continuidad operativa de servicios de salud esenciales.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>Se descubrió una vulnerabilidad crítica de corrupción de memoria en Node.js 26 (CVE-2026-143945) dentro de la implementación de JSON.parse() del motor V8. Esta falla permite a atacantes provocar denegaciones de servicio e incluso ejecutar código remoto no autenticado mediante cadenas JSON profundamente anidadas. Se urge actualizar a la versión 26.15.1.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>La falla CVE-2026-143945 permite la ejecución remota de código sin necesidad de credenciales previas.</li>
+            <li>El problema se detona al procesar entradas JSON con niveles extremos de anidación en el motor V8.</li>
+            <li>Los desarrolladores y administradores deben migrar inmediatamente a Node.js versión 26.15.1.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level medium">AMENAZA MEDIA</span>
-    <h2><a href="https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch">Your private conversation could end up on someone else’s Apple Watch</a></h2>
+    <h2><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI Attack Tools are Making Margin Calls on Tech Debt</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Apple pospuso el lanzamiento de sus funciones Siri Recap y Live Rewind para Apple Watch debido a preocupaciones sobre la privacidad de los usuarios y a revisiones legales en estados como Nuevo Hampshire en torno a la grabación no autorizada de conversaciones.</p>
+    <p>El auge y proliferación de herramientas de ciberataque impulsadas por inteligencia artificial, como ARTEX y Cairn, está provocando una oleada de intrusiones automatizadas. Estas soluciones automatizadas aprovechan la deuda técnica acumulada por las organizaciones y las fallas de configuración conocidas para vulnerar redes a gran escala.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Las funciones retrasadas podían capturar accidentalmente audios y conversaciones de personas cercanas sin su consentimiento.</li>
-            <li>Existen riesgos regulatorios en entidades con leyes estrictas sobre consentimiento de grabación entre dos partes.</li>
-            <li>Apple mantendrá las herramientas en revisión hasta solventar los problemas de privacidad detectados.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>SonicWall emitió parches de emergencia para subsanar una falla crítica de evasión de autenticación (CVE-2026-152654) en sus dispositivos de la serie SMA 1000 con firmware 12.4.x. La vulnerabilidad permite a atacantes remotos sin credenciales alterar configuraciones y obtener control total del sistema operativo por SSH, registrándose ya posibles intentos de explotación en entornos reales.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>La vulnerabilidad crítica permite la omisión de autenticación a atacantes remotos no autenticados.</li>
-            <li>Los atacantes pueden manipular ajustes de seguridad y conseguir acceso administrativo mediante SSH.</li>
-            <li>Se han detectado indicios de explotación activa, por lo que se recomienda aplicar los parches de inmediato.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html">Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>Un grupo de atacantes comprometió los sistemas de integración continua (CI) del lenguaje de programación Julia debido a la reutilización de una clave criptográfica de sellado, logrando sustraer credenciales activas de AWS, tokens de PyPI y otros secretos confidenciales. Aunque los mantenedores revocaron los accesos y mitigaron la falla, no descartan la filtración de registros de los servidores de paquetes.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>El incidente fue provocado por el reuso de una clave de sellado en la infraestructura de CI de Julia.</li>
-            <li>Los atacantes robaron tokens de PyPI y llaves de acceso productivas de AWS.</li>
-            <li>Se implementaron revocaciones inmediatas de credenciales mientras continúa el análisis de bitácoras comprometidas.</li>
+            <li>Herramientas basadas en IA como ARTEX y Cairn automatizan el escaneo y la explotación de redes vulnerables.</li>
+            <li>La falta de mantenimiento y la deuda técnica histórica se convirtieron en el blanco predilecto de estos ataques.</li>
+            <li>Las empresas deben auditar configuraciones obsoletas y acelerar el retiro de sistemas heredados sin soporte.</li>
         </ul>
     </div>
 </section>
