@@ -89,78 +89,78 @@
         <div class="newsletter-container">
             <div class="newsletter-header">
                 <h1>Resumen Semanal de Ciberseguridad</h1>
-                <div class="date">Semana del 25 de diciembre, 2026</div>
+                <div class="date">Semana del 28 de diciembre, 2026</div>
             </div>
             <div class="newsletter-intro">
                 <p>Mantente al día con las últimas amenazas, vulnerabilidades y desarrollos en ciberseguridad. Nuestro resumen semanal te brinda información clave de fuentes confiables para proteger tu organización.</p>
             </div>
             <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html">Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Ciberdelincuentes presuntamente vinculados a Irán están utilizando sitios web falsificados que suplantan a Atlantic Council y a CBS News para distribuir puertas traseras en sistemas macOS y Windows mediante tácticas de ingeniería social al estilo ClickFix. La campaña tiene en la mira a investigadores de centros de pensamiento y analistas de políticas públicas, simulando flujos para agendar reuniones virtuales.</p>
+    <p>Se descubrió una vulnerabilidad crítica (CVE-2026-155101) en MongoDB Ops Manager que permite a atacantes no autenticados restablecer las contraseñas de los administradores, incluyendo la cuenta de Propietario Global (Global Owner), debido a un fallo en el manejo de mayúsculas y minúsculas en Unicode (case-folding). Se insta a los administradores a actualizar sus implementaciones de inmediato a las versiones 8.0.29 o 9.0.3.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Suplantación de dominios reconocidos de medios de comunicación y organizaciones de análisis internacional.</li>
-            <li>Uso de señuelos tipo "ClickFix" para engañar a los usuarios y lograr la ejecución de malware en Windows y macOS.</li>
-            <li>Ataques dirigidos con fines de espionaje enfocados en personal clave de investigación y diplomacia.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/">21st December– Threat Intelligence Report</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>Este reporte de inteligencia sobre amenazas documenta incidentes de gran escala, incluyendo afectaciones a sistemas estatales de desempleo impulsadas por IA, un ataque de ransomware contra la petrolera Orlen y una vulneración de datos en el Aeropuerto de Changi. Asimismo, analiza fallas críticas como la CVE-2026-131524 en Cisco, campañas activas de los grupos StormBamboo y RandApp, y el surgimiento de marcos de ataque automatizados con IA.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>Incidentes graves de ciberseguridad dirigidos a infraestructura crítica, aeropuertos y servicios públicos.</li>
-            <li>Identificación y explotación de vulnerabilidades críticas en tecnologías empresariales de Cisco.</li>
-            <li>Crecimiento acelerado en la adopción de herramientas y frameworks basados en inteligencia artificial por parte de actores maliciosos.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>SonicWall emitió parches de seguridad urgentes para atender una vulnerabilidad crítica de omisión de autenticación (CVE-2026-152654) que afecta a los dispositivos de la serie SMA 1000 con firmware versión 12.4.x. Este fallo permite a atacantes remotos no autenticados consultar archivos de configuración, alterar parámetros de seguridad y potencialmente tomar el control total del sistema operativo a través de SSH, habiéndose detectado ya posibles intentos de explotación activa.</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>Falla crítica (CVE-2026-152654) de evasión de autenticación con sospecha de explotación en entornos reales.</li>
-            <li>Riesgo de toma de control total del dispositivo mediante acceso remoto no autorizado vía SSH.</li>
-            <li>Recomendación prioritaria de instalar inmediatamente las actualizaciones oficiales en todos los equipos afectados.</li>
-        </ul>
-    </div>
-</section>
-<section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</a></h2>
-    <p><strong>Resumen:</strong></p>
-    <p>Apple lanzó actualizaciones para corregir una vulnerabilidad de día cero (CVE-2026-145459) en MobileBackup, la cual presuntamente ha sido explotada en ataques dirigidos contra objetivos específicos. Las actualizaciones también resuelven una fuga de direcciones IP en el motor WebKit y una falla en la validación de certificados digitales dentro de BoringSSL (CVE-2026-114015).</p>
-    <div class="key-points">
-        <h4>Puntos clave:</h4>
-        <ul>
-            <li>Mitigación de un zero-day en MobileBackup aprovechado en ataques sofisticados contra individuos de alto perfil.</li>
-            <li>Corrección de vulnerabilidades secundarias asociadas con la exposición de IPs en WebKit y certificados en BoringSSL.</li>
-            <li>Llamado a los usuarios de iPhone e iPad para aplicar los parches del sistema operativo de manera inmediata.</li>
+            <li>La falla CVE-2026-155101 permite la toma de control de cuentas administrativas sin necesidad de credenciales previas.</li>
+            <li>El problema se origina por una validación inadecuada en el procesamiento de caracteres Unicode al procesar solicitudes de restablecimiento.</li>
+            <li>Es indispensable aplicar el parche actualizando de inmediato a MongoDB Ops Manager 8.0.29 o 9.0.3.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level medium">AMENAZA MEDIA</span>
-    <h2><a href="https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks">Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6</a></h2>
+    <h2><a href="https://www.wiz.io/blog/ai-cyber-incident-trends-data">Cyber Incident Velocity in the Age of AI-Enabled Attackers</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Tenable Research puso a prueba el modelo Claude Opus 5.6 de Anthropic utilizando accesos de Red Team dentro del Cyber Verification Program, concluyendo que supera a versiones previas en la priorización de rutas de ataque críticas y en la validación segura de exploits. No obstante, las evaluaciones también evidenciaron ciertos puntos ciegos técnicos y bloqueos de seguridad criptográfica demasiado restrictivos.</p>
+    <p>Wiz Research y su equipo de respuesta a incidentes (CIRT) reportaron un incremento de 4.5 veces en las solicitudes de contención, junto con una alza en incidentes cibernéticos públicos. Este informe destaca el impacto tangible de los atacantes que utilizan herramientas de inteligencia artificial y la velocidad de explotación masiva en campañas como NemesIIS.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Mayor precisión del modelo de IA para identificar y ordenar vectores de ataque de alto riesgo.</li>
-            <li>Capacidad para asistir en la validación controlada de vulnerabilidades sin poner en riesgo la infraestructura.</li>
-            <li>Presencia continua de restricciones defensivas y puntos ciegos que aún requieren supervisión humana experta.</li>
+            <li>Las solicitudes de respuesta a incidentes se dispararon un 450%, evidenciando una mayor agresividad en los ataques corporativos.</li>
+            <li>El uso de IA por parte de ciberdelincuentes acelera los ciclos de intrusión y la explotación inicial de vulnerabilidades.</li>
+            <li>Incidentes masivos como NemesIIS subrayan la necesidad de reforzar la visibilidad y detección rápida en entornos de nube.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>Actores maliciosos comprometieron múltiples sitios web de noticias internacionales y la CDN de una red de colegios para distribuir las cadenas de exploits de iOS conocidas como DarkSword y Coruna. El ataque apunta a versiones desactualizadas de iPhone con el fin de extraer contraseñas del llavero de iCloud, conversaciones privadas y billeteras de criptomonedas.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>Se implementaron ataques de tipo "watering hole" mediante la manipulación de portales informativos y redes CDN legítimas.</li>
+            <li>Los paquetes de exploits DarkSword y Coruna comprometen dispositivos que ejecutan versiones vulnerables del sistema operativo iOS.</li>
+            <li>El malware está diseñado específicamente para exfiltrar claves, credenciales del llavero, mensajes y fondos en criptomonedas.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level high">AMENAZA ALTA</span>
+    <h2><a href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html">iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>Investigadores de seguridad identificaron una vulnerabilidad en la validación de certificados (CVE-2026-114015) en la compilación de BoringSSL para iOS, la cual permitía a atacantes dentro del alcance inalámbrico suplantar la identidad del dueño del equipo vía AirDrop y forzar la apertura automática de archivos PDF maliciosos sin requerir interacción de la víctima. Apple corrigió este problema a partir de la actualización iOS 27.3.1.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>La falla CVE-2026-114015 permitía una ejecución de tipo "cero clics" (zero-click) mediante conexiones inalámbricas cercanas.</li>
+            <li>El atacante podía engañar a AirDrop para simular que el emisor era el propio usuario y abrir archivos automáticamente.</li>
+            <li>Apple emitió la corrección de seguridad en iOS 27.3.1, por lo que es prioritario mantener los equipos al día.</li>
+        </ul>
+    </div>
+</section>
+<section class="article-section">
+    <span class="threat-level medium">AMENAZA MEDIA</span>
+    <h2><a href="https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/">21st December– Threat Intelligence Report</a></h2>
+    <p><strong>Resumen:</strong></p>
+    <p>El informe semanal de inteligencia de amenazas analiza incidentes relevantes a nivel global, incluyendo disrupciones respaldadas por IA contra sistemas de desempleo gubernamentales, un ataque de ransomware contra la petrolera Orlen y una filtración de datos en el Aeropuerto de Changi. Asimismo, se examina la vulnerabilidad crítica de Cisco (CVE-2026-131524) y operaciones activas de grupos como StormBamboo y RandApp.</p>
+    <div class="key-points">
+        <h4>Puntos clave:</h4>
+        <ul>
+            <li>Se confirma el uso de esquemas asistidos por IA dirigidos a vulnerar infraestructuras críticas y servicios gubernamentales.</li>
+            <li>Ataques de ransomware y filtraciones de datos impactaron sectores clave como hidrocarburos y logística aeroportuaria.</li>
+            <li>Se enfatiza el seguimiento a la vulnerabilidad CVE-2026-131524 en Cisco y la actividad de espionaje del grupo StormBamboo.</li>
         </ul>
     </div>
 </section>
