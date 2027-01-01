@@ -89,85 +89,85 @@
         <div class="newsletter-container">
             <div class="newsletter-header">
                 <h1>Resumen Semanal de Ciberseguridad</h1>
-                <div class="date">Semana del 28 de diciembre, 2026</div>
+                <div class="date">Semana del 1 de enero, 2027</div>
             </div>
             <div class="newsletter-intro">
                 <p>Mantente al día con las últimas amenazas, vulnerabilidades y desarrollos en ciberseguridad. Nuestro resumen semanal te brinda información clave de fuentes confiables para proteger tu organización.</p>
             </div>
             <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Se descubrió una vulnerabilidad crítica (CVE-2026-155101) en MongoDB Ops Manager que permite a atacantes no autenticados restablecer las contraseñas de los administradores, incluyendo la cuenta de Propietario Global (Global Owner), debido a un fallo en el manejo de mayúsculas y minúsculas en Unicode (case-folding). Se insta a los administradores a actualizar sus implementaciones de inmediato a las versiones 8.0.29 o 9.0.3.</p>
+    <p>La CISA añadió ocho fallas de seguridad explotadas activamente a su catálogo de vulnerabilidades conocidas aprovechadas (KEV). Estas vulnerabilidades afectan a Trellix HX Console, VMware vCenter y PaperCut NG y MF, por lo que la agencia instó con urgencia a las dependencias federales a aplicar los parches correspondientes.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>La falla CVE-2026-155101 permite la toma de control de cuentas administrativas sin necesidad de credenciales previas.</li>
-            <li>El problema se origina por una validación inadecuada en el procesamiento de caracteres Unicode al procesar solicitudes de restablecimiento.</li>
-            <li>Es indispensable aplicar el parche actualizando de inmediato a MongoDB Ops Manager 8.0.29 o 9.0.3.</li>
+            <li>La CISA sumó ocho vulnerabilidades críticas en explotación activa a su catálogo KEV.</li>
+            <li>Las plataformas comprometidas incluyen software empresarial ampliamente utilizado como VMware vCenter y Trellix HX.</li>
+            <li>Se urgió a los administradores a actualizar los sistemas de inmediato para prevenir intrusiones y movimientos laterales.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level medium">AMENAZA MEDIA</span>
-    <h2><a href="https://www.wiz.io/blog/ai-cyber-incident-trends-data">Cyber Incident Velocity in the Age of AI-Enabled Attackers</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html">Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Wiz Research y su equipo de respuesta a incidentes (CIRT) reportaron un incremento de 4.5 veces en las solicitudes de contención, junto con una alza en incidentes cibernéticos públicos. Este informe destaca el impacto tangible de los atacantes que utilizan herramientas de inteligencia artificial y la velocidad de explotación masiva en campañas como NemesIIS.</p>
+    <p>Especialistas en seguridad revelaron una campaña masiva donde un ciberdelincuente utilizó el firewall comprometido de una universidad en Indonesia para escanear más de 351,000 sitios de WordPress, buscando complementos vulnerables para desplegar web shells de Alfa Team y extraer información confidencial mediante Telegram.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Las solicitudes de respuesta a incidentes se dispararon un 450%, evidenciando una mayor agresividad en los ataques corporativos.</li>
-            <li>El uso de IA por parte de ciberdelincuentes acelera los ciclos de intrusión y la explotación inicial de vulnerabilidades.</li>
-            <li>Incidentes masivos como NemesIIS subrayan la necesidad de reforzar la visibilidad y detección rápida en entornos de nube.</li>
+            <li>Un atacante aprovechó la infraestructura de red de una universidad indonesia para realizar escaneos masivos en la web.</li>
+            <li>Se implementaron herramientas potenciadas por IA para ubicar vulnerabilidades e implantar web shells maliciosas.</li>
+            <li>La información obtenida fue exfiltrada hacia canales de Telegram en conjunto con actividades vinculadas al grupo Cinnabar Starling.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Actores maliciosos comprometieron múltiples sitios web de noticias internacionales y la CDN de una red de colegios para distribuir las cadenas de exploits de iOS conocidas como DarkSword y Coruna. El ataque apunta a versiones desactualizadas de iPhone con el fin de extraer contraseñas del llavero de iCloud, conversaciones privadas y billeteras de criptomonedas.</p>
+    <p>Un atacante no identificado logró vulnerar los entornos de prueba temporales Vibe de Mistral AI a principios de noviembre, lo que pudo haber expuesto código fuente, archivos e historiales de sesión de los clientes. Mistral contuvo el incidente en pocas horas, pero recomendó a sus usuarios revocar cualquier credencial guardada en esos espacios.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Se implementaron ataques de tipo "watering hole" mediante la manipulación de portales informativos y redes CDN legítimas.</li>
-            <li>Los paquetes de exploits DarkSword y Coruna comprometen dispositivos que ejecutan versiones vulnerables del sistema operativo iOS.</li>
-            <li>El malware está diseñado específicamente para exfiltrar claves, credenciales del llavero, mensajes y fondos en criptomonedas.</li>
+            <li>Se detectó un acceso no autorizado a los entornos de pruebas temporales operados por Mistral AI.</li>
+            <li>Existe el riesgo latente de que código propietario, archivos confidenciales y credenciales hayan sido expuestos.</li>
+            <li>La empresa cerró los espacios comprometidos y recomendó revocar tokens y llaves de acceso de forma preventiva.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
-    <span class="threat-level high">AMENAZA ALTA</span>
-    <h2><a href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html">iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</a></h2>
+    <span class="threat-level low">AMENAZA BAJA</span>
+    <h2><a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">Happy 17th Birthday to KrebsOnSecurity.com</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>Investigadores de seguridad identificaron una vulnerabilidad en la validación de certificados (CVE-2026-114015) en la compilación de BoringSSL para iOS, la cual permitía a atacantes dentro del alcance inalámbrico suplantar la identidad del dueño del equipo vía AirDrop y forzar la apertura automática de archivos PDF maliciosos sin requerir interacción de la víctima. Apple corrigió este problema a partir de la actualización iOS 27.3.1.</p>
+    <p>El portal KrebsOnSecurity conmemoró su 17º aniversario repasando sus investigaciones más destacadas de 2026, entre las que se incluyen el rastreo de las botnets de IoT Kimwolf y Popa, ataques a la cadena de suministro de TeamPCP, fugas de datos en la CISA, la brecha de licencias en IDScan.net y extorsiones ligadas a ShinyHunters.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>La falla CVE-2026-114015 permitía una ejecución de tipo "cero clics" (zero-click) mediante conexiones inalámbricas cercanas.</li>
-            <li>El atacante podía engañar a AirDrop para simular que el emisor era el propio usuario y abrir archivos automáticamente.</li>
-            <li>Apple emitió la corrección de seguridad en iOS 27.3.1, por lo que es prioritario mantener los equipos al día.</li>
+            <li>El blog de periodismo de investigación en ciberseguridad celebró 17 años ininterrumpidos de publicaciones y análisis.</li>
+            <li>Se hizo un recuento de las investigaciones clave del año, abarcando botnets de dispositivos IoT y ataques a cadenas de suministro.</li>
+            <li>Se destacaron casos de alto impacto mediático, como incidentes de extorsión cibernética y exposiciones de datos personales.</li>
         </ul>
     </div>
 </section>
 <section class="article-section">
     <span class="threat-level medium">AMENAZA MEDIA</span>
-    <h2><a href="https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/">21st December– Threat Intelligence Report</a></h2>
+    <h2><a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</a></h2>
     <p><strong>Resumen:</strong></p>
-    <p>El informe semanal de inteligencia de amenazas analiza incidentes relevantes a nivel global, incluyendo disrupciones respaldadas por IA contra sistemas de desempleo gubernamentales, un ataque de ransomware contra la petrolera Orlen y una filtración de datos en el Aeropuerto de Changi. Asimismo, se examina la vulnerabilidad crítica de Cisco (CVE-2026-131524) y operaciones activas de grupos como StormBamboo y RandApp.</p>
+    <p>Una operación internacional coordinada por la INTERPOL, bautizada como HAECHI-VII, abarcó 48 países y permitió identificar a 5,760 sospechosos, además de confiscar cerca de 142 millones de dólares en activos vinculados a diversas modalidades de fraude financiero por medios electrónicos.</p>
     <div class="key-points">
         <h4>Puntos clave:</h4>
         <ul>
-            <li>Se confirma el uso de esquemas asistidos por IA dirigidos a vulnerar infraestructuras críticas y servicios gubernamentales.</li>
-            <li>Ataques de ransomware y filtraciones de datos impactaron sectores clave como hidrocarburos y logística aeroportuaria.</li>
-            <li>Se enfatiza el seguimiento a la vulnerabilidad CVE-2026-131524 en Cisco y la actividad de espionaje del grupo StormBamboo.</li>
+            <li>El operativo multinacional HAECHI-VII logró la cooperación policial coordinada en 48 jurisdicciones internacionales.</li>
+            <li>Se aseguraron más de 142 millones de dólares relacionados con estafas y fraudes financieros en línea.</li>
+            <li>Las autoridades identificaron a más de 5,700 presuntos operadores involucrados en esquemas globales de ciberdelincuencia.</li>
         </ul>
     </div>
 </section>
         </div>
     </main>
     <footer>
-        <p>&copy; 2026 Visión Competitiva. Todos los derechos reservados.</p>
+        <p>&copy; 2027 Visión Competitiva. Todos los derechos reservados.</p>
     </footer>
     <button class="back-to-top" onclick="scrollToTop()">↑</button>
     <script>
